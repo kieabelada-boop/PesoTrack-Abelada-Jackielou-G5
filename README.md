@@ -9,7 +9,7 @@ G5
 
 ## Live Deployment
 
-- **Deployment Link:** `https://<your-render-app-name>.onrender.com` *(Replace with your live Render URL after deploying `main`)*
+- **Deployment Link:** https://pesotrack-abelada-jackielou-g5.onrender.com
 - **Hosting Platform:** Render (Web Service with Gunicorn + WhiteNoise)
 - **Hosted Database:** Supabase (PostgreSQL)
 
@@ -81,7 +81,7 @@ Use the following test accounts to explore each role on the deployed application
    - `SECRET_KEY` — Django secret key
    - `DEBUG` — `True` for local development, `False` for production
    - `ALLOWED_HOSTS` — Comma-separated allowed hosts (e.g., `localhost,127.0.0.1`)
-   - `CSRF_TRUSTED_ORIGINS` — Comma-separated HTTPS origins for production (e.g., `https://your-app.onrender.com`)
+   - `CSRF_TRUSTED_ORIGINS` — Comma-separated HTTPS origins for production (e.g., `https://pesotrack-abelada-jackielou-g5.onrender.com`)
    - `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_SSLMODE` — Hosted PostgreSQL / Supabase credentials (or `DATABASE_URL`)
 
 5. **Apply database migrations:**
