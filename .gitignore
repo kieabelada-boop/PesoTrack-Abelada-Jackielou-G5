@@ -11,5 +11,8 @@ __pycache__/
 # Environment Variables / Secrets
 .env
 
+# Collected Static Files (generated during deployment build)
+staticfiles/
+
 # Database
 db.sqlite3
